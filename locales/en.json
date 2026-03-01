@@ -1,0 +1,67 @@
+{
+  "help_leadcows": "lead cows to pen (wheat required)",
+  "help_findcows": "find cows",
+  "help_home": "go home",
+  "help_sethome": "set home point",
+  "help_rest": "stop, come to player, status, help",
+
+  "home_set_log": "Home set: {{x}} {{y}} {{z}}",
+  "home_set_reply": "home saved: {{x}} {{y}} {{z}}",
+  "home_not_set": "home not set. Stand where you want and say !sethome",
+  "home_going_log": "Going home: {{x}} {{y}} {{z}}",
+  "home_going_reply": "going home ({{x}} {{y}} {{z}}).",
+
+  "stop_idle": "nothing to do.",
+  "stop_ok": "stopped.",
+  "stop_log": "Stopped by command, goal cleared",
+
+  "come_not_found": "player {{name}} not found or too far.",
+  "come_log": "Going to player \"{{name}}\" (following, 2 blocks)",
+  "come_reply": "going to {{name}}.",
+
+  "command_unknown": "unknown command. Say {{prefix}}help",
+  "command_from": "Command from {{user}}: {{msg}}",
+
+  "status_free": " idle",
+  "status_leading": " leading cows to pen",
+  "status_exploring": " exploring for cows",
+  "status_template": "HP: {{health}}/20 | Food: {{food}}/20 |{{doing}}",
+
+  "explore_already": "already exploring for cows.",
+  "explore_start_log": "Explore: started, walking in one direction (angle {{angle}}°)",
+  "explore_start_reply": "no cows nearby — exploring in one direction, will tell when I find some.",
+  "explore_step": "Explore: step {{step}}, going to {{x}} {{y}} {{z}}",
+  "explore_found_log": "Explore: found cow, going to {{x}} {{y}} {{z}}",
+  "explore_found_reply": "found cows at {{x}} {{y}} {{z}}, going there.",
+  "explore_off": "Explore: off",
+  "explore_stopped": "search stopped.",
+  "explore_arrived_log": "Explore: arrived at cows at {{x}} {{y}} {{z}}, leaving explore mode",
+  "explore_arrived_reply": "arrived at cows at {{x}} {{y}} {{z}}. Give wheat and !leadcows to lead.",
+
+  "cows_leading_stop": "leading cows now. Say !stop.",
+  "cows_going_log": "findcows: cow nearby, going to {{x}} {{y}} {{z}}",
+  "cows_going_reply": "going to cow at {{x}} {{y}} {{z}}. Give wheat and say !leadcows to lead.",
+  "cows_no_near": "findcows: no cows in 64 blocks — starting exploration",
+  "cows_leading_busy": "already leading cows. Say !stop to stop.",
+  "cows_no_wheat": "no wheat — can't lead. Say !findcows, I'll find cows and come to them.",
+  "cows_lead_start_log": "Lead cows: on, will lead up to 5 to pen {{x}} {{y}} {{z}}",
+  "cows_lead_start_reply": "looking for cows and leading to pen...",
+  "cows_lead_wheat": "Lead: holding wheat",
+  "cows_error": "error: {{err}}",
+  "cows_lead_off": "Lead cows: off",
+  "cows_no_32_log": "Lead: no cows in 32 blocks",
+  "cows_no_32_reply": "no cows nearby (32 blocks).",
+  "cows_lead_to_cow": "Lead: going to cow at {{cx}} {{cy}} {{cz}}, then pen {{px}} {{py}} {{pz}}",
+  "cows_lead_to_pen": "Lead: at cow, going to pen {{x}} {{y}} {{z}}",
+  "cows_lead_done_log": "Lead: brought cow to pen",
+  "cows_lead_done_reply": "brought cow to pen.",
+  "cows_path_reset": "Lead: path reset",
+
+  "eat_log": "Food: hunger {{food}}/20, ate {{item}}",
+
+  "index_connecting": "Connecting to {{host}}:{{port}} (username: {{username}})...",
+  "index_joined": "Joined the server.",
+  "index_login_sent": "Sent /login command",
+  "index_kicked": "Kicked: {{reason}}",
+  "index_end": "Disconnected: {{reason}}"
+}

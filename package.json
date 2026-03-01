@@ -1,0 +1,19 @@
+{
+  "name": "flayerbot",
+  "version": "1.0.0",
+  "description": "Minecraft bot using mineflayer: commands, lead cows to the pen",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": ["minecraft", "mineflayer", "bot"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mineflayer": "^4.17.0",
+    "mineflayer-pathfinder": "^2.4.5"
+  }
+}
